@@ -1,0 +1,4 @@
+# Keep line endings consistent between Windows, macOS and Linux
+* text=auto eol=lf
+*.csv text eol=lf
+*.ipynb text eol=lf

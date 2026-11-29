@@ -1,0 +1,19 @@
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# Generated outputs
+figures/
+htru2_presentation_figures.zip
+
+# Cached UCI download (re-created automatically on first run)
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
